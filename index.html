@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#155eef"><meta name="description" content="كسالي - أدوات دراسية وأكاديمية تعمل محلياً دون خدمات خارجية">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./style.css"><title>كسالي | مساعدك الأكاديمي</title>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo">ك</span><div><b>KASALI</b><small>مساعدك الأكاديمي المحلي</small></div></div><div class="top-actions"><span id="net" class="pill">جاري الفحص...</span><button id="themeBtn" class="ghost">☾</button></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="eyebrow">مساحة دراسية شخصية</p><h1>أنجز أكثر، واتعب أقل.</h1><p>أدوات أكاديمية محلية. ملفاتك تبقى على جهازك، ولا توجد مفاتيح API أو حسابات مطلوبة.</p></div><div class="hero-mark">K</div></section>
+<nav class="tabs" id="tabs">
+<button class="tab active" data-page="home">الرئيسية</button><button class="tab" data-page="refs">المراجع و APA</button><button class="tab" data-page="writer">محرر النصوص</button><button class="tab" data-page="study">المساعد الدراسي</button><button class="tab" data-page="translate">قاموس الترجمة</button>
+</nav>
+<section id="home" class="page active">
+<div class="grid">
+<article class="tile"><span>📚</span><h3>إدارة المراجع</h3><p>أضف مراجعك ورتبها ونسّقها بصيغة APA 7 الأساسية.</p><button data-go="refs">فتح الأداة</button></article>
+<article class="tile"><span>✍️</span><h3>محرر النصوص</h3><p>تنظيف النص، عدّ الكلمات، واستخراج ملخص مقتطف من نصك.</p><button data-go="writer">فتح الأداة</button></article>
+<article class="tile"><span>🧠</span><h3>المساعد الدراسي</h3><p>أنشئ أسئلة مراجعة وبطاقات تعليمية من المادة التي تلصقها.</p><button data-go="study">فتح الأداة</button></article>
+<article class="tile"><span>🌐</span><h3>قاموس الترجمة</h3><p>قاموس مصطلحات أساسي عربي/إنجليزي يعمل دون اتصال.</p><button data-go="translate">فتح الأداة</button></article>
+</div>
+<div class="notice"><b>تنبيه مهم</b><p>هذه نسخة محلية بلا ذكاء اصطناعي خارجي. البحث العلمي المباشر على الإنترنت والترجمة الحرة وإعادة الصياغة الدلالية غير متاحة دون اتصال أو نموذج لغوي.</p></div>
+</section>
+<section id="refs" class="page">
+<div class="section-head"><div><p class="eyebrow">REFERENCE MANAGER</p><h2>المراجع العلمية</h2></div><button id="exportRefs" class="secondary">تصدير المراجع</button></div>
+<div class="panel"><h3>إضافة مرجع</h3><div class="formgrid">
+<label>نوع المصدر<select id="rtype"><option value="article">مقال مجلة</option><option value="book">كتاب</option><option value="web">صفحة ويب</option></select></label>
+<label>المؤلف / المؤلفون<input id="rauthor" placeholder="Surname, A. A."></label><label>السنة<input id="ryear" placeholder="2024"></label><label>العنوان<input id="rtitle" placeholder="عنوان البحث أو الكتاب"></label><label>المجلة / الناشر<input id="rvenue" placeholder="اسم المجلة أو الناشر"></label><label>المجلد والعدد والصفحات<input id="rdetails" placeholder="12(3), 20–35"></label><label>DOI أو الرابط<input id="rdoi" placeholder="https://doi.org/..."></label>
+</div><button id="addRef">حفظ المرجع</button></div>
+<div class="panel"><div class="section-head"><h3>مكتبتي</h3><input id="refFilter" class="search" placeholder="بحث في المراجع..."></div><div id="refList" class="items empty">لا توجد مراجع بعد.</div></div>
+</section>
+<section id="writer" class="page">
+<div class="section-head"><div><p class="eyebrow">TEXT WORKSPACE</p><h2>محرر النصوص</h2></div><span class="pill">معالجة محلية</span></div>
+<div class="panel"><label>النص</label><textarea id="sourceText" rows="12" placeholder="الصق النص هنا..."></textarea><div class="stats"><span id="wordCount">0 كلمة</span><span id="charCount">0 حرف</span></div>
+<div class="actions"><button id="cleanText">تنظيف المسافات</button><button id="summarize" class="secondary">ملخص مقتطف</button><button id="copyText" class="secondary">نسخ النص</button><button id="clearText" class="danger">مسح</button></div><label class="mt">النتيجة</label><textarea id="writerOutput" rows="8" placeholder="تظهر النتيجة هنا..." readonly></textarea></div>
+<div class="notice"><b>كيف يعمل الملخص؟</b><p>يختار جملاً من النص وفق كلماتها المتكررة وموقعها. هو تلخيص استخراجي بسيط، وليس فهماً دلالياً أو إعادة صياغة بالذكاء الاصطناعي.</p></div>
+</section>
+<section id="study" class="page">
+<div class="section-head"><div><p class="eyebrow">STUDY TOOLS</p><h2>المساعد الدراسي</h2></div><span class="pill">بدون نموذج خارجي</span></div>
+<div class="panel"><label>الصق محاضرة أو مادة دراسية</label><textarea id="studyText" rows="10" placeholder="الصق نص المحاضرة أو الفصل..."></textarea><div class="actions"><button id="makeQuestions">إنشاء أسئلة مراجعة</button><button id="makeCards" class="secondary">إنشاء بطاقات</button></div><div id="studyOutput" class="items"></div></div>
+<div class="notice"><b>ملاحظة</b><p>الأسئلة تُستخرج من الجمل الموجودة في النص وقد تحتاج إلى مراجعة بشرية. لا يجيب النظام عن مسائل جديدة ولا يستنتج معلومات غير موجودة في المادة.</p></div>
+</section>
+<section id="translate" class="page">
+<div class="section-head"><div><p class="eyebrow">OFFLINE GLOSSARY</p><h2>قاموس المصطلحات</h2></div><span class="pill">قاموس مدمج</span></div>
+<div class="panel"><label>ابحث عن مصطلح عربي أو إنجليزي</label><input id="termSearch" placeholder="مثلاً: photosynthesis أو البناء الضوئي"><div id="termResults" class="items empty">اكتب مصطلحاً للبحث في القاموس المدمج.</div></div>
+<div class="notice"><b>حدود القاموس</b><p>هذا ليس مترجماً عاماً. يحتوي على مفردات أكاديمية وعلمية أساسية فقط، ويمكن توسيع قاموسه بإضافة مصطلحات إلى ملف التطبيق.</p></div>
+</section>
+<footer>© KASALI · يعمل محلياً · لا يتم إرسال نصوصك إلى أي خادم</footer>
+</main><script src="./app.js"></script></body></html>
