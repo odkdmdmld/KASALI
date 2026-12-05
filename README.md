@@ -1,31 +1,32 @@
-# KASALI Offline
+# KASALI PRO
+موقع ثابت للنشر على GitHub Pages. لا يحتاج Backend أو Node أو API Keys.
 
-نسخة ثابتة لا تحتاج إلى Node.js أو API Key أو خادم أو نموذج خارجي أو مكتبات CDN.
+## النشر
+1. فك ZIP وارفع محتوياته إلى جذر مستودع GitHub.
+2. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+3. افتح رابط الموقع بعد النشر.
 
-## النشر على GitHub Pages
-1. أنشئ مستودع GitHub جديداً.
-2. ارفع **كل محتويات هذا المجلد** إلى جذر المستودع، وليس ملف ZIP نفسه.
-3. افتح Settings ثم Pages.
-4. اختر Deploy from a branch ثم `main` و`/(root)` ثم Save.
-5. افتح رابط GitHub Pages مرة واحدة مع الإنترنت. بعد تحميل الموقع وتسجيل Service Worker يمكن إعادة فتحه دون اتصال.
+## الخدمات والوظائف
+- البحث داخل الموقع: Crossref REST API وEurope PMC REST API بلا مفتاح.
+- روابط بحث خارجية: Google Scholar وPubMed وDOAJ وScienceDirect وSpringerLink وResearchGate وSemantic Scholar وarXiv.
+- تصفية نتائج البحث حسب السنة والنوع والوصول المفتوح.
+- حفظ مراجع APA مبدئية محلياً وتصديرها TXT.
+- إعادة صياغة قواعدية محلية بقاموس مرادفات محدود، وليست ذكاءً اصطناعياً.
+- LanguageTool public endpoint للتدقيق بلا مفتاح، بحدود استخدام؛ النص يرسل إلى الخدمة.
+- رفع TXT/MD/CSV/PDF/DOCX/صور. PDF.js وMammoth وTesseract تُحمّل تلقائياً من CDN عند الحاجة.
+- أسئلة وبطاقات ومخطط مفاهيم استخراجية من النص.
+- ترجمة 24 لغة عبر MyMemory بلا مفتاح. الحصة المجانية اليومية محدودة.
+- Service Worker لتخزين ملفات الموقع بعد أول زيارة.
 
-## ما الذي يعمل؟
-- حفظ المراجع محلياً في المتصفح وتنسيق APA أساسي.
-- تصدير المراجع إلى ملف نصي.
-- تنظيف النص وعدّ الكلمات وملخص استخراجي بسيط.
-- إنشاء مطالبات مراجعة وبطاقات من الجمل الملصقة.
-- قاموس مصطلحات أكاديمية/زراعية مدمج محدود.
-- الوضع الليلي وواجهة عربية متجاوبة.
+## حدود وشفافية
+البحث والترجمة والتدقيق واستخراج نصوص PDF/DOCX/الصور تحتاج الإنترنت عند أول تحميل أو الاستخدام. لا توجد خدمة API Key أو خادم خاص. Crossref وEurope PMC يعرضان بيانات وصفية وروابط، ولا يضمنان مجانية النص الكامل. Google Scholar والمواقع الأخرى روابط بحث خارجية ولا يتم كشط نتائجها. APA تنسيق أولي ويحتاج مراجعة. إعادة الصياغة ليست نموذجاً توليدياً. أسئلة المساعد ومخططه استخراجية ولا تفهم المادة مثل المدرس الذكي.
 
-## ما الذي لا يفعله؟
-- لا يوجد بحث مباشر عن مصادر أو جلب DOI من الإنترنت.
-- لا توجد إعادة صياغة دلالية أو كشف استلال أو كشف AI.
-- لا توجد ترجمة حرة للنصوص.
-- لا يحل مسائل جديدة ولا يجيب مثل ChatGPT.
-هذه الوظائف تحتاج اتصالاً بمصادر أو نموذجاً لغوياً، وهو غير موجود عمداً في هذه النسخة.
-
-## الخصوصية والبيانات
-المراجع محفوظة في `localStorage` على المتصفح والجهاز الحالي. لا ترفع بياناتك تلقائياً إلى أي جهة. مسح بيانات المتصفح قد يحذف المكتبة المحلية. صدّر مراجعك دورياً.
-
-## ملاحظة مهمة
-GitHub Pages يحتاج اتصالاً بالإنترنت لزيارة الموقع أول مرة. لا يمكن لموقع لم يتم تنزيل ملفاته مسبقاً أن يظهر من العدم دون اتصال. هذه النسخة تخزن ملفات التطبيق الثابتة بعد أول تحميل عبر Service Worker.
+## روابط التوثيق
+- Crossref API: https://www.crossref.org/documentation/retrieve-metadata/rest-api/
+- Crossref authentication: https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication/
+- Europe PMC: https://dev.europepmc.org/RestfulWebService
+- LanguageTool public API: https://dev.languagetool.org/public-http-api
+- MyMemory: https://mymemory.translated.net/doc/
+- PDF.js: https://mozilla.github.io/pdf.js/
+- Mammoth.js: https://github.com/mwilliamson/mammoth.js
+- Tesseract.js: https://tesseract.projectnaptha.com/

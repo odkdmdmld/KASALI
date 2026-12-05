@@ -1,18 +1,1 @@
-{
-  "name": "KASALI Offline",
-  "short_name": "KASALI",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#f4f7fc",
-  "theme_color": "#155eef",
-  "lang": "ar",
-  "dir": "rtl",
-  "icons": [
-    {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+{"name":"KASALI PRO","short_name":"KASALI","start_url":"./","display":"standalone","background_color":"#f4f7fc","theme_color":"#155eef","lang":"ar","dir":"rtl","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
